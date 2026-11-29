@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pikogamestudio.com/sitemap.xml

@@ -1,0 +1,62 @@
+:root { color-scheme: light; --green: #246b45; --ink: #22382d; --muted: #52665a; --paper: #f4f7f3; --line: #d8e3d9; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 95px; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; line-height: 1.8; }
+a { color: inherit; text-underline-offset: 5px; }
+a:focus-visible { outline: 3px solid var(--green); outline-offset: 6px; }
+.container { width: min(1120px, calc(100% - 64px)); margin-inline: auto; }
+.skip-link { position: fixed; top: -100px; left: 16px; z-index: 10; background: white; padding: 12px; }
+.skip-link:focus { top: 12px; }
+header { background: #fff; border-bottom: 1px solid var(--line); }
+.header-content { min-height: 80px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.logo { color: var(--green); font-size: 38px; font-weight: 800; letter-spacing: -2px; text-decoration: none; display: flex; align-items: center; gap: 15px; }
+.logo span { font-size: 10px; line-height: 1.5; letter-spacing: 2px; font-weight: 600; border-left: 1px solid var(--line); padding-left: 15px; }
+nav { display: flex; gap: 28px; font-size: 14px; }
+nav a { text-decoration: none; }
+nav a:hover { color: var(--green); text-decoration: underline; }
+main { padding-top: 32px; }
+.hero { padding: 60px 64px 64px; border-radius: 20px; background: #e4eee2; }
+.eyebrow { color: var(--green); font-size: 16px; margin: 0 0 22px; font-weight: 600; }
+h1 { font-size: clamp(42px, 5.2vw, 64px); line-height: 1.25; letter-spacing: -2px; margin: 0 0 24px; font-weight: 650; }
+.hero-description { max-width: 520px; font-size: 18px; color: var(--muted); margin: 0 0 32px; }
+.button { display: inline-block; background: var(--green); color: white; padding: 11px 24px; border-radius: 6px; text-decoration: none; font-size: 15px; transition: background .2s; }
+.button:hover { background: #174e31; }
+h2 { font-size: 28px; letter-spacing: -.5px; line-height: 1.4; margin: 0 0 28px; font-weight: 650; }
+.about { padding: 76px 32px 64px; }
+.about-content { display: grid; grid-template-columns: 1fr 1.15fr; gap: 64px; }
+.lead { font-size: 25px; line-height: 1.65; margin: 0; }
+.body-copy { color: var(--muted); font-size: 16px; }
+.body-copy p { margin: 0 0 18px; }
+.focus { padding: 48px 32px 60px; border-top: 1px solid var(--line); }
+dl { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 64px; }
+dt { font-size: 20px; margin-bottom: 12px; font-weight: 600; color: var(--green); }
+dd { margin: 0; color: var(--muted); max-width: 440px; }
+.contact { margin-bottom: 64px; background: #e4eee2; border-radius: 16px; padding: 40px 32px; display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+.contact h2 { margin-bottom: 12px; }
+.contact p { color: var(--muted); margin: 0; font-size: 15px; }
+.contact > a { color: var(--green); font-size: 20px; overflow-wrap: anywhere; }
+footer { border-top: 1px solid var(--line); padding: 28px 0; color: var(--muted); font-size: 13px; }
+footer .container { display: flex; justify-content: space-between; gap: 20px; align-items: center; }
+footer p { margin: 0; }
+footer span { font-weight: 600; }
+@media (max-width: 767px) {
+  .container { width: calc(100% - 36px); }
+  .header-content { min-height: 72px; }
+  .logo { font-size: 32px; }
+  .logo span { display: none; }
+  nav { gap: 18px; font-size: 13px; }
+  main { padding-top: 20px; }
+  .hero { padding: 36px 24px 40px; border-radius: 14px; }
+  h1 { font-size: clamp(36px, 10vw, 48px); letter-spacing: -1px; }
+  .hero-description { font-size: 16px; }
+  h2 { font-size: 25px; }
+  .about { padding: 48px 8px 32px; }
+  .about-content { grid-template-columns: 1fr; gap: 24px; }
+  .lead { font-size: 22px; }
+  .focus { padding: 36px 8px 40px; }
+  dl { grid-template-columns: 1fr; gap: 28px; }
+  .contact { flex-direction: column; align-items: flex-start; padding: 28px 24px; margin-bottom: 40px; }
+  .contact > a { font-size: 17px; }
+  footer .container { flex-direction: column; align-items: flex-start; gap: 8px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .button { transition: none; } }
