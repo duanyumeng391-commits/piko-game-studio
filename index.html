@@ -3,56 +3,65 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Piko Game Studio | 移动游戏开发与发行</title>
-  <meta name="description" content="Piko Game Studio 专注移动游戏开发与发行，致力于创造轻松、有趣的游戏体验。欢迎联系洽谈商务合作。">
-  <meta name="theme-color" content="#246b45">
+  <title>Piko Games Limited | 移动游戏开发与发行</title>
+  <meta name="description" content="Piko Games Limited 专注移动游戏开发与发行，用细致的产品设计，创造轻松、有趣的游戏体验。欢迎联系洽谈商务合作。">
+  <meta name="theme-color" content="#f8faff">
   <link rel="canonical" href="https://pikogamestudio.com/">
-  <meta property="og:title" content="Piko Game Studio">
-  <meta property="og:description" content="专注移动游戏开发与发行，创造轻松、有趣的游戏体验。">
+  <meta property="og:title" content="Piko Games Limited">
+  <meta property="og:description" content="认真做游戏，轻松享快乐。专注移动游戏开发与发行。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://pikogamestudio.com/">
+  <meta property="og:image" content="https://pikogamestudio.com/assets/creative-texture.jpg">
+  <link rel="preload" href="assets/site-font.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip-link" href="#main">跳到正文</a>
-  <header>
+  <header class="site-header">
     <div class="container header-content">
-      <a class="logo" href="#" aria-label="Piko Game Studio 首页">piko<span>GAME STUDIO</span></a>
-      <nav aria-label="主导航">
-        <a href="#about">关于我们</a>
-        <a href="#contact">联系我们</a>
-      </nav>
+      <a class="logo" href="/" aria-label="Piko Games Limited 首页">piko<span>games</span></a>
+      <nav aria-label="主导航"><a href="#about">关于我们</a><a href="#contact">联系我们</a></nav>
     </div>
   </header>
-  <main id="main" class="container">
-    <section class="hero" aria-labelledby="hero-title">
-      <p class="eyebrow">Piko Game Studio</p>
-      <h1 id="hero-title">让快乐，<br>融入每一天。</h1>
-      <p class="hero-description">专注移动游戏开发与发行，为全球玩家创造轻松、有趣的游戏体验。</p>
-      <a class="button" href="#about">了解 Piko</a>
+  <main id="main">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Piko Games Limited</p>
+        <h1 id="hero-title">认真做游戏，<br><span>轻松享快乐。</span></h1>
+        <p class="hero-description">让有趣的创意成为日常的快乐。<br>专注移动游戏开发与发行，为每一次体验用心。</p>
+        <a class="button" href="#about">了解 Piko <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-art"><img src="assets/creative-texture.jpg" alt="蓝色波浪层叠延伸的抽象艺术纹理" width="1400" height="1867" fetchpriority="high"></div>
     </section>
-    <section id="about" class="about" aria-labelledby="about-title">
+    <section id="about" class="about container" aria-labelledby="about-title">
       <h2 id="about-title">关于我们</h2>
       <div class="about-content">
-        <p class="lead">从一个有趣的想法开始，<br>做值得反复体验的游戏。</p>
+        <p class="lead">从一个有趣的想法，<br>到一份简单的快乐。</p>
         <div class="body-copy">
-          <p>Piko Game Studio 专注于移动游戏的研发与发行。我们关注玩家的日常体验，希望通过容易上手的玩法和细致的产品设计，让游戏成为生活中轻松的一刻。</p>
+          <p>Piko Games Limited 专注于移动游戏的研发与发行。我们关注玩家的日常体验，通过容易上手的玩法和细致的产品设计，让游戏成为生活中轻松的一刻。</p>
           <p>从创意探索、产品开发到发行运营，我们重视每一个环节，也重视每一位玩家的反馈。持续打磨游戏体验，是我们坚持的方向。</p>
         </div>
       </div>
     </section>
     <section class="focus" aria-labelledby="focus-title">
-      <h2 id="focus-title">我们专注的方向</h2>
-      <dl>
-        <div><dt>移动游戏研发</dt><dd>探索直观的玩法，打磨操作、节奏与细节，让游戏易于上手、乐于体验。</dd></div>
-        <div><dt>游戏发行与运营</dt><dd>围绕产品与玩家需求，持续完善内容与服务，与合作伙伴一起探索更多可能。</dd></div>
-      </dl>
+      <div class="container">
+        <h2 id="focus-title">我们专注的方向</h2>
+        <dl>
+          <div class="focus-item"><dt>移动游戏研发</dt><dd>探索直观的玩法，打磨操作、节奏与细节，让游戏易于上手、乐于体验。</dd></div>
+          <div class="focus-item"><dt>游戏发行与运营</dt><dd>围绕产品与玩家需求，持续完善内容与服务，与合作伙伴一起探索更多可能。</dd></div>
+        </dl>
+      </div>
     </section>
-    <section id="contact" class="contact" aria-labelledby="contact-title">
-      <div><h2 id="contact-title">联系我们</h2><p>商务合作、产品交流或玩家反馈，欢迎来信。</p></div>
-      <a href="mailto:admin@pikogamestudio.com">admin@pikogamestudio.com</a>
+    <section id="contact" class="contact container" aria-labelledby="contact-title">
+      <div class="contact-heading"><h2 id="contact-title">联系我们</h2><p>一起，让好想法发生。</p></div>
+      <div class="contact-details">
+        <p>商务合作、产品交流或玩家反馈，欢迎来信。</p>
+        <a class="email-link" href="mailto:admin@pikogamestudio.com">admin@pikogamestudio.com <span aria-hidden="true">↗</span></a>
+        <p class="legal-name">Piko Games Limited</p>
+        <address>Rm C12, 12/F, Wong King Indl Bldg<br>192-198 Choi Hung Rd, San Po Kong<br>Kowloon, Hong Kong</address>
+      </div>
     </section>
   </main>
-  <footer><div class="container"><span>Piko Game Studio</span><p>&copy; 2026 Piko Game Studio. All rights reserved.</p></div></footer>
+  <footer><div class="container"><span class="footer-logo">piko games</span><p>&copy; 2026 Piko Games Limited. All rights reserved.</p></div></footer>
 </body>
 </html>
