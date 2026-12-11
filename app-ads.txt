@@ -1,4 +1,4 @@
-OWNERDOMAIN=glimmerjoy.net
+OWNERDOMAIN=pikogamestudio.com
 
 #Meta
 facebook.com, 437887862336720, DIRECT, c3e20eee3f780d68
