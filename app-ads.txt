@@ -5,6 +5,7 @@ facebook.com, 437887862336720, DIRECT, c3e20eee3f780d68
 
 #Admob
 google.com, pub-1969096339266802, DIRECT, f08c47fec0942fa0
+google.com, pub-2958123172356093, DIRECT, f08c47fec0942fa0
 
 #Ironsource
 ironsrc.com, 267327, DIRECT
