@@ -3522,3 +3522,42 @@ video.unrulymedia.com, 657436911, RESELLER, 98c21ef9a666c68b
 video.unrulymedia.com, 848837292, RESELLER, 98c21ef9a666c68b
 xandr.com, 13799, RESELLER, f5ab79cb980f11d1
 xandr.com, 15840, RESELLER, f5ab79cb980f11d1
+
+#Chartboost (added 2026-12-17)
+yieldmo.com, 2807970144171533194, RESELLER
+pubmatic.com, 159277, RESELLER
+video.unrulymedia.com, 6934634821880853826, RESELLER
+video.unrulymedia.com, 436487936, RESELLER
+video.unrulymedia.com, 158727213, RESELLER
+appnexus.com, 12622, RESELLER
+media.net, 8CUSC3UJ7, RESELLER
+appnexus.com, 15774, RESELLER
+video.unrulymedia.com, 7418256711870870085, RESELLER
+appnexus.com, 14416, RESELLER
+media.net, 8cu1cp7pm, RESELLER
+lijit.com, 511365, RESELLER, fafdf38b16bf6b2b #VoiseTech
+video.unrulymedia.com, 3881266972, RESELLER
+keenkale.com, 43421, RESELLER
+video.unrulymedia.com, 3948367200, RESELLER
+video.unrulymedia.com, 2148207460, RESELLER
+programmaticx.ai, 6845438, RESELLER
+video.unrulymedia.com, 906352066, RESELLER
+media.net, 8CUC0721K, RESELLER
+app-stock.com, 343264, RESELLER
+video.unrulymedia.com, 2099898025, RESELLER
+xandr.com, 13291, RESELLER
+smartadserver.com, 4140, RESELLER
+video.unrulymedia.com, 2979066401945419350, RESELLER
+video.unrulymedia.com, 2444764291, RESELLER
+dauup.com, 34101, RESELLER
+app-stock.com, 132556, RESELLER
+freewheel.tv, 1137745, RESELLER
+mintegral.com, 10005, RESELLER
+axonix.com, 59202, RESELLER
+adform.com, 2671, RESELLER
+adform.com, 2904, RESELLER
+video.unrulymedia.com, 649652654350370180, RESELLER
+adform.com, 3016, RESELLER
+eliteappgrade.com, 171013, RESELLER
+video.unrulymedia.com, 3226865594, RESELLER
+iion.io, 10162, RESELLER
