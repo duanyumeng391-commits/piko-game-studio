@@ -3467,3 +3467,58 @@ voisetech.com, 1034, RESELLER
 inmobi.com, 94262e51745c4a88863d51a61d0af6b6, RESELLER, 83e75a7ae333ca9d
 video.unrulymedia.com, 837864616, RESELLER
 e-planning.net, e1028cf4f3301b90, RESELLER, c1ba615865ed87b2
+
+#Chartboost (added 2026-12-17)
+smartadserver.com, 4456, RESELLER, 060d053dcf45cbf3
+video.unrulymedia.com, 3634565696, RESELLER, 6f752381ad5ec0e5
+smartadserver.com, 4926, RESELLER, 060d053dcf45cbf3
+google.com, pub-1682595508078257, RESELLER, f08c47fec0942fa0
+smartadserver.com, 5026, RESELLER, 060d053dcf45cbf3
+xad.com, 241, RESELLER, 81cbf0a75a5e0e9a
+themediagrid.com, SWH94X, RESELLER, 35d5010d7789b49d
+smartadserver.com, 4457, RESELLER, 060d053dcf45cbf3
+smartadserver.com, 4539, RESELLER, 060d053dcf45cbf3
+smartadserver.com, 1247, RESELLER, 060d053dcf45cbf3
+smartadserver.com, 4868, RESELLER, 060d053dcf45cbf3
+indexexchange.com, 186081, RESELLER, 50b1c356f2c5c8fc
+smartadserver.com, 4625, RESELLER, 060d053dcf45cbf3
+
+#Bigo (added 2026-12-17)
+indexexchange.com, 211613, RESELLER, 50b1c356f2c5c8fc
+smartadserver.com, 3713, RESELLER, 060d053dcf45cbf3
+smartadserver.com, 5450, RESELLER, 060d053dcf45cbf3
+yahoo.com, 55771, RESELLER, e1a5b5b6e3255540
+smartyads.com, 300045, RESELLER, fd2bde0ff2e62c5d
+themediagrid.com, FWN84J, RESELLER, 9fac4a4a87c2a44f
+themediagrid.com, DQ6AMB, RESELLER, 9fac4a4a87c2a44f
+themediagrid.com, MRPYL1, RESELLER, 9fac4a4a87c2a44f
+brightcom.com, 20480, RESELLER, b3868b187e4b6402
+indexexchange.com, 192505, RESELLER, 50b1c356f2c5c8fc
+smartadserver.com, 4024, RESELLER, 060d053dcf45cbf3
+rubiconproject.com, 27136, RESELLER, 0bfd66d529a5580
+pubnative.net, 1018531, RESELLER, d641df8625486a7b
+sharethrough.com, 4782, RESELLER, d53b998a7bd4ecd2
+sharethrough.com, 5407, RESELLER, 060d053dcf45cbf3
+genieesspv.jp, s39, RESELLER
+
+#Unity (added 2026-12-17)
+smartadserver.com, 4578, RESELLER, 060d053dcf45cbf3
+themediagrid.com, FALINO, RESELLER, 9fac4a4a87c2a44f
+
+#DT (added 2026-12-17)
+adyoulike.com, a2226c27fc2a6773f6a2b365e013513a, RESELLER, 4ad745ead2958bf7
+adyoulike.com, f78b24039641337f06634ab9a3da4b48, RESELLER, 4ad745ead2958bf7
+media.net, 8CU12AQ1Y, RESELLER, 818f58666cabc936
+smartadserver.com, 3817, RESELLER, 060d053dcf45cbf3
+smartadserver.com, 4284, RESELLER, 060d053dcf45cbf3
+smartadserver.com, 4343, RESELLER, 060d053dcf45cbf3
+themediagrid.com, A6CWLO, RESELLER, 9fac4a4a87c2a44f
+themediagrid.com, A8X5S7, RESELLER, 9fac4a4a87c2a44f
+themediagrid.com, NC7LXT, RESELLER, 9fac4a4a87c2a44f
+video.unrulymedia.com, 169764768, RESELLER, 98c21ef9a666c68b
+video.unrulymedia.com, 322585001, RESELLER, 98c21ef9a666c68b
+video.unrulymedia.com, 389957698, RESELLER, 98c21ef9a666c68b
+video.unrulymedia.com, 657436911, RESELLER, 98c21ef9a666c68b
+video.unrulymedia.com, 848837292, RESELLER, 98c21ef9a666c68b
+xandr.com, 13799, RESELLER, f5ab79cb980f11d1
+xandr.com, 15840, RESELLER, f5ab79cb980f11d1
