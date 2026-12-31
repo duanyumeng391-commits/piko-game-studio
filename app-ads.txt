@@ -3561,3 +3561,18 @@ adform.com, 3016, RESELLER
 eliteappgrade.com, 171013, RESELLER
 video.unrulymedia.com, 3226865594, RESELLER
 iion.io, 10162, RESELLER
+
+#Bigo (added 2026-12-31)
+genieesspv.jp, s29, RESELLER
+triplelift.com, 14860, RESELLER, 6c33edb13117fd86
+themediagrid.com, 328HRE, RESELLER, 9fac4a4a87c2a44f
+richaudience.com, Qq0yB8YjBj, RESELLER
+vdo.ai, 20154, RESELLER
+improvedigital.com, 3101, RESELLER
+loopme.com, 22655, RESELLER, 6c8d5f95897a5a3b
+
+#BidMachine (added 2026-12-31)
+theagenticx.ai, 687741, RESELLER
+themediagrid.com, RIX2M5, RESELLER, 9fac4a4a87c2a44f
+apester.com, 1105, RESELLER
+adyoulike.com, 4d5014f8da11fc0a70ebbda5d4537935, RESELLER
